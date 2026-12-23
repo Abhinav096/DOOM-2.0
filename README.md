@@ -1,28 +1,21 @@
-💀 DOOM 2.0 💀
-A Modern Tribute to Classic Doom — Built with Pygame
+# DOOM 2.0
 
-About
-DOOM 2.0 is a brutal, fast-paced 2D shooter crafted with the Pygame library, paying homage to the legendary DOOM series. Step into a hellish battlefield where every corridor hides new horrors. Blast your way through swarms of demonic enemies, uncover secret paths, and fight for survival in an unforgiving pixelated world!
+A first-person raycasting shooter built with Python and Pygame, inspired by the classic DOOM.
 
-Experience the heart-pounding intensity of retro shooters — reimagined for today.
+![Gameplay](sreenshots/0.gif)
 
-Features
-🎯 Tight, responsive 2D shooter gameplay
+## Features
+- Pseudo-3D rendering using raycasting
+- Three enemy types that find their way to you
+- Shotgun combat and regenerating health
+- Sound effects and music
 
-👿 Multiple terrifying enemy types with unique behaviors
+## Run it
+```bash
+pip install -r requirements.txt
+python main.py
+```
+Press Space or Enter to skip the loading screen.
 
-🔥 A deadly arsenal: shotguns, plasma rifles, chainsaws, and more
-
-🎨 Retro-style pixel art with modern effects
-
-🗺️ Maze-like, secret-filled maps
-
-🧠 Smart AI enemies that hunt you down
-
-📈 Scaling difficulty — the deeper you go, the deadlier it gets
-
-🔊 Dynamic metal-inspired soundtrack and gritty sound effects
-
-🛡️ Health kits, ammo packs, armor upgrades
-
-🚪 Doors, teleporters, hidden areas, and epic boss battles
+## Controls
+W A S D to move, mouse to turn, left click to shoot, Esc to quit.
