@@ -68,11 +68,6 @@ class Game:
             self.update()
             self.draw()    
 
-def Starter():
-    if __name__ == '__main__':
-        game = Game()
-        game.run()
-
 def play_video(video_path):
     cap = cv2.VideoCapture(video_path)
     cv2.namedWindow("Loading Screen", cv2.WINDOW_NORMAL)
@@ -81,12 +76,14 @@ def play_video(video_path):
         ret, frame = cap.read()
         if ret:
             cv2.imshow("Loading Screen", frame)
-        key = cv2.waitKey(1) & 0xFF
-        if key == ord(' ') or key == 13: #13 is ASCAII value of "Enter Button"
-            break        
+        key = cv2.waitKey(30) & 0xFF
+        if key == ord(' ') or key == 13:  # Space or Enter
+            break
     cap.release()
     cv2.destroyAllWindows()
 
-Start = Starter()
-print(Start)
-play_video("resources/Loading.mp4")
+
+if __name__ == '__main__':
+    play_video("resources/Loading.mp4")
+    game = Game()
+    game.run()
